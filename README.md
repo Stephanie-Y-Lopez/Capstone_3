@@ -10,5 +10,5 @@ My analysis consists of reviewing EmporiUm's sales performance over the last fou
 ## In this repository I have uploaded,
 - Supporting project data 
 - My Power BI report
-- 10-minute presentation video link:
+- 10-minute presentation video link: https://docs.google.com/videos/d/1nvNqYDk5Eg7q-4mm2qFwgHEmueZQ4-JX4Er1DguaoOI/play
 - PowerPoint presentation
